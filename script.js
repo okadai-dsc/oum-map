@@ -1,5 +1,5 @@
 const now = new Date();
-import { buildings } from './buildings.js?v=1.0.0';
+import { buildings } from './buildings.js?v=1.0.1';
 // 地図の初期化
 var map = L.map('map', {
   minZoom: 16, 
