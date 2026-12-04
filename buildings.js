@@ -6,7 +6,7 @@ export const buildings = [
     category: "cafeterria",
     type: "floor_text", 
     icon_size: "big",
-    image: "images/muscat.jpg",
+    image: "images/muscat.webp",
     coordinate: [34.68943,133.92047],
     floors: [
       { floor: "1F",
@@ -23,7 +23,7 @@ export const buildings = [
     category: "cafeterria",
     type: "floor_text", 
     icon_size: "big",
-    image: "images/pione.jpg",
+    image: "images/pione.webp",
     coordinate: [34.68934,133.92440],
     floors: [
       { floor: "1F",
@@ -38,7 +38,7 @@ export const buildings = [
     category: "cafeterria",
     type: "floor_text", 
     icon_size: "big",
-    image: "images/peach.jpg",
+    image: "images/peach.webp",
     coordinate:[34.68731,133.92006],
     floors: [
       { floor: "1F",
@@ -57,7 +57,7 @@ export const buildings = [
     category: "cafe",
     type: "floor_text",
     icon_size: "big", 
-    image: "images/Uni_hall.jpg",
+    image: "images/Uni_hall.webp",
     coordinate:[34.68671,133.92052],
     /*floors: [
       { floor: "1F",
@@ -70,7 +70,7 @@ export const buildings = [
     category: "cafe",
     type: "floor_text", 
     icon_size: "big",
-    image: "images/J_cafe.jpg",
+    image: "images/J_cafe.webp",
     coordinate:[34.68526,133.91953],
     floors: [
       { floor: "1F",
@@ -83,7 +83,7 @@ export const buildings = [
     name: "中央図書館",
     category: "library",
     type: "floor_text", 
-    image: "images/library.jpg",
+    image: "images/library.webp",
     coordinate:[34.68956,133.91961],
     /*floors: [
       { floor: "1F",
@@ -97,7 +97,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/ShimizuGym.jpg",
+    image: "images/shimizuGym.webp",
     coordinate:[34.68609, 133.92058],
   },
   {
@@ -106,7 +106,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/Gym_2.jpg",
+    image: "images/Gym_2.webp",
     coordinate:[34.68550, 133.92018],
   },
   {
@@ -115,7 +115,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/Budokan_1.jpg",
+    image: "images/Budokan_1.webp",
     coordinate:[34.68538, 133.92141],
   },
   {
@@ -124,7 +124,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/Budokan_2.jpg",
+    image: "images/Budokan_2.webp",
     coordinate:[34.68540, 133.92178],
   },
   {
@@ -133,7 +133,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/BoxBound.jpg",
+    image: "images/BoxBound.webp",
     coordinate:[34.68536, 133.92286],
   },
   {
@@ -142,7 +142,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/SportsManagement.jpg",
+    image: "images/SportsManagement.webp",
     coordinate:[34.68549, 133.92382],
   },
   {
@@ -151,7 +151,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/KouyuCulturalClub.jpg",
+    image: "images/KouyuCulturalClub.webp",
     coordinate:[34.68552, 133.92460],
   },
   {
@@ -160,7 +160,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/KouyuSportsClub.jpg",
+    image: "images/KouyuSportsClub.webp",
     coordinate:[34.68683, 133.92510],
   },
   {
@@ -169,7 +169,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/KouyuTraining.jpg",
+    image: "images/KouyuTraining.webp",
     coordinate:[34.68667, 133.92536],
   },
   {
@@ -178,7 +178,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/Horse.jpg",
+    image: "images/Horse.webp",
     coordinate:[34.68917, 133.92690],
   },
   {
@@ -187,7 +187,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/Kyudo.jpg",
+    image: "images/Kyudo.webp",
     coordinate:[34.68852, 133.92685],
   },
   {
@@ -196,7 +196,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/AnniversaryHall.jpg",
+    image: "images/AnniversaryHall.webp",
     coordinate:[34.68723, 133.91864],
   },
   {
@@ -205,7 +205,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/InfoCenter.jpg",
+    image: "images/InfoCenter.webp",
     coordinate:[34.68996, 133.92054],
   },
   {
@@ -214,7 +214,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/HeadBound.jpg",
+    image: "images/HeadBound.webp",
     coordinate:[34.68679, 133.91862],
   },
   {
@@ -223,7 +223,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/InternationalHall.jpg",
+    image: "images/InternationalHall.webp",
     coordinate:[34.69045, 133.91932],
   },
   {
@@ -232,7 +232,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/HospitalCenter.jpg",
+    image: "images/HospitalCenter.webp",
     coordinate:[34.68738, 133.92075],
   },
   {
@@ -241,7 +241,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/incubator.jpg",
+    image: "images/incubator.webp",
     coordinate:[34.68686, 133.91619],
   },
   {
@@ -250,7 +250,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/SportCenter.jpg",
+    image: "images/SportCenter.webp",
     coordinate:[34.68657, 133.91629],
   },
   {
@@ -259,7 +259,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/Kuwanoki.jpg",
+    image: "images/Kuwanoki.webp",
     coordinate:[34.68701, 133.91241],
   },
   {
@@ -268,7 +268,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/Womans.jpg",
+    image: "images/Womans.webp",
     coordinate:[34.68650, 133.91241],
   },
   {
@@ -277,7 +277,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/Womans.jpg",
+    image: "images/Womans.webp",
     coordinate:[34.68617, 133.91241],
   },
   {
@@ -286,7 +286,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/Tsushima.jpg",
+    image: "images/Tsushima.webp",
     coordinate:[34.68420, 133.91775],
   },
   {
@@ -295,7 +295,7 @@ export const buildings = [
     category: "etc",
     layerGroup: "etc",
     type: "floor_text", 
-    image: "images/TraSerCenter.jpg",
+    image: "images/TraSerCenter.webp",
     coordinate:[34.69052, 133.92064],
   },
   //一般教育棟
@@ -313,7 +313,7 @@ export const buildings = [
     category: "genEdu",
     layerGroup: "genEdu",
     type: "floor_text", 
-    image: "images/genEduBound_abc.jpg",
+    image: "images/genEduBound_abc.webp",
     coordinate:[34.68700,133.92200],
   },
   {
@@ -322,7 +322,7 @@ export const buildings = [
     category: "genEdu",
     layerGroup: "genEdu",
     type: "floor_text", 
-    image: "images/genEduBound_de.jpg",
+    image: "images/genEduBound_de.webp",
     coordinate:[34.68614,133.92194],
   },
   //工学部棟
@@ -340,7 +340,7 @@ export const buildings = [
     category: "eng",
     layerGroup: "eng",
     type: "floor_text",
-    image: "images/engBound_1.jpg", 
+    image: "images/engBound_1.webp", 
     coordinate:[34.68968,133.92157],
   },
   {
@@ -349,7 +349,7 @@ export const buildings = [
     category: "eng",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engBound_2.jpg",
+    image: "images/engBound_2.webp",
     coordinate:[34.68946,133.92258],
   },
   {
@@ -358,7 +358,7 @@ export const buildings = [
     category: "eng",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engBound_3.jpg",
+    image: "images/engBound_3.webp",
     coordinate:[34.68988,133.92277],
   },
   {
@@ -367,7 +367,7 @@ export const buildings = [
     category: "eng",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engBound_4.jpg",
+    image: "images/engBound_4.webp",
     coordinate:[34.69000,133.92339],
   },
   {
@@ -376,7 +376,7 @@ export const buildings = [
     category: "eng",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engBound_5.jpg",
+    image: "images/engBound_5.webp",
     coordinate:[34.68976,133.92360],
   },
   {
@@ -385,7 +385,7 @@ export const buildings = [
     category: "eng",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engBound_6.jpg",
+    image: "images/engBound_6.webp",
     coordinate:[34.68989,133.92437],
   },
   {
@@ -395,7 +395,7 @@ export const buildings = [
     icon_size: "small",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engBound_7.jpg",
+    image: "images/engBound_7.webp",
     coordinate:[34.69010, 133.92105],
   },
   {
@@ -405,7 +405,7 @@ export const buildings = [
     icon_size: "small",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engBound_8.jpg",
+    image: "images/engBound_8.webp",
     coordinate:[34.69011, 133.92136],
   },
   {
@@ -415,7 +415,7 @@ export const buildings = [
     icon_size: "small",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engBound_9.jpg",
+    image: "images/engBound_9.webp",
     coordinate:[34.69018,133.92206],
   },
   {
@@ -425,7 +425,7 @@ export const buildings = [
     icon_size: "small",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engBound_10.jpg",
+    image: "images/engBound_10.webp",
     coordinate:[34.69021,133.92252],
   },
   {
@@ -435,7 +435,7 @@ export const buildings = [
     icon_size: "small",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engBound_11.jpg",
+    image: "images/engBound_11.webp",
    coordinate:[34.69018,133.92269],
   },
   {
@@ -445,7 +445,7 @@ export const buildings = [
     icon_size: "small",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engBound_12.jpg",
+    image: "images/engBound_12.webp",
     coordinate:[34.69021,133.92294],
   },
   {
@@ -455,7 +455,7 @@ export const buildings = [
     icon_size: "small",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engBound_13.jpg",
+    image: "images/engBound_13.webp",
     coordinate:[34.69023,133.92363],
   },
   {
@@ -465,7 +465,7 @@ export const buildings = [
     icon_size: "small",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engBound_14.jpg",
+    image: "images/engBound_14.webp",
     coordinate:[34.69022,133.92393],
   },
   {
@@ -475,7 +475,7 @@ export const buildings = [
     icon_size: "small",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engBound_15.jpg",
+    image: "images/engBound_15.webp",
     coordinate: [34.69018,133.92422],
   },
   {
@@ -485,7 +485,7 @@ export const buildings = [
     icon_size: "small",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engBound_16.jpg",
+    image: "images/engBound_16.webp",
     coordinate: [34.69032,133.92438],
   },
   {
@@ -495,7 +495,7 @@ export const buildings = [
     icon_size: "small",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engBound_17.jpg",
+    image: "images/engBound_17.webp",
     coordinate: [34.69055,133.92129],
   },
   {
@@ -505,7 +505,7 @@ export const buildings = [
     icon_size: "small",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engBound_18.jpg",
+    image: "images/engBound_18.webp",
     coordinate: [34.69054,133.92145],
   },
   {
@@ -515,7 +515,7 @@ export const buildings = [
     icon_size: "small",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engBound_19.jpg",
+    image: "images/engBound_19.webp",
     coordinate: [34.69054,133.92180],
   },
   {
@@ -525,7 +525,7 @@ export const buildings = [
     icon_size: "small",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engBound_20.jpg",
+    image: "images/engBound_20.webp",
     coordinate: [34.69054,133.92217],
   },
   {
@@ -535,7 +535,7 @@ export const buildings = [
     icon_size: "small",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engBound_21.jpg",
+    image: "images/engBound_21.webp",
     coordinate: [34.69061,133.92295],
   },
   {
@@ -545,7 +545,7 @@ export const buildings = [
     icon_size: "small",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engSer.jpg",
+    image: "images/engSer.webp",
     coordinate: [34.69060, 133.92346],
   },
   {
@@ -555,7 +555,7 @@ export const buildings = [
     icon_size: "small",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engSer.jpg",
+    image: "images/engSer.webp",
     coordinate: [34.69063,133.92401],
   },
   {
@@ -564,7 +564,7 @@ export const buildings = [
     category: "eng",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engNat.jpg",
+    image: "images/engNat.webp",
     coordinate: [34.68947,133.92313],
   },
   {
@@ -573,7 +573,7 @@ export const buildings = [
     category: "eng",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engCommons.jpg",
+    image: "images/engCommons.webp",
     coordinate: [34.68940,133.92387],
   },
   {
@@ -582,7 +582,7 @@ export const buildings = [
     category: "eng",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engEnv.jpg",
+    image: "images/engEnv.webp",
     coordinate: [34.68974,133.92505],
   },
   {
@@ -591,7 +591,7 @@ export const buildings = [
     category: "eng",
     layerGroup: "eng",
     type: "floor_text", 
-    image: "images/engNewTechCenter.jpg",
+    image: "images/engNewTechCenter.webp",
     coordinate: [34.68971, 133.92642],
   },
   //理学部
@@ -609,7 +609,7 @@ export const buildings = [
     category: "sci",
     layerGroup: "sci",
     type: "floor_text",
-    image: "images/sciBound_main.jpg", 
+    image: "images/sciBound_main.webp", 
     coordinate: [34.68845,133.92025],
   },
   {
@@ -618,7 +618,7 @@ export const buildings = [
     category: "sci",
     layerGroup: "sci",
     type: "floor_text",
-    image: "images/sciBound_2.jpg", 
+    image: "images/sciBound_2.webp", 
     coordinate: [34.68868,133.92187],
   },
   {
@@ -627,7 +627,7 @@ export const buildings = [
     category: "sci",
     layerGroup: "sci",
     type: "floor_text",
-    image: "images/sciCollabo.jpg", 
+    image: "images/sciCollabo.webp", 
     coordinate: [34.68826,133.92146],
   },
   {
@@ -636,7 +636,7 @@ export const buildings = [
     category: "sci",
     layerGroup: "sci",
     type: "floor_text",
-    image: "images/sciNatRes.jpg", 
+    image: "images/sciNatRes.webp", 
     coordinate: [34.68864,133.92277],
   },
   {
@@ -645,7 +645,7 @@ export const buildings = [
     category: "sci",
     layerGroup: "sci",
     type: "floor_text",
-    image: "images/sciIntRes.jpg", 
+    image: "images/sciIntRes.webp", 
     coordinate: [34.68827,133.92199],
   },
   {
@@ -654,7 +654,7 @@ export const buildings = [
     category: "sci",
     layerGroup: "sci",
     type: "floor_text",
-    image: "images/sciLifeSupp.jpg", 
+    image: "images/sciLifeSupp.webp", 
     coordinate: [34.68820,133.92280],
   },
   {
@@ -663,7 +663,7 @@ export const buildings = [
     category: "sci",
     layerGroup: "sci",
     type: "floor_text",
-    image: "images/sciInnoLab.jpg", 
+    image: "images/sciInnoLab.webp", 
     coordinate: [34.68848,133.92287],
   },
   //文・法・経学部
@@ -681,7 +681,7 @@ export const buildings = [
     category: "hum",
     layerGroup: "hum",
     type: "floor_text",
-    image: "images/humCulRes.jpg", 
+    image: "images/humCulRes.webp", 
     coordinate: [34.68813,133.91854],
   },
   {
@@ -690,7 +690,7 @@ export const buildings = [
     category: "hum",
     layerGroup: "hum",
     type: "floor_text",
-    image: "images/humBound_1.jpg", 
+    image: "images/humBound_1.webp", 
     coordinate: [34.68895,133.91833],
   },
   {
@@ -699,7 +699,7 @@ export const buildings = [
     category: "hum",
     layerGroup: "hum",
     type: "floor_text",
-    image: "images/humBound_2.jpg", 
+    image: "images/humBound_2.webp", 
     coordinate: [34.68847,133.91836],
   },
   {
@@ -708,7 +708,7 @@ export const buildings = [
     category: "hum",
     layerGroup: "hum",
     type: "floor_text",
-    image: "images/humLec.jpg", 
+    image: "images/humLec.webp", 
     coordinate: [34.68954,133.91862],
   },
   {
@@ -717,7 +717,7 @@ export const buildings = [
     category: "hum",
     layerGroup: "hum",
     type: "floor_text",
-    image: "images/humArcRoom.jpg", 
+    image: "images/humArcRoom.webp", 
     coordinate: [34.68998,133.91855],
   },
   //農学部
@@ -735,7 +735,7 @@ export const buildings = [
     category: "agr",
     layerGroup: "agr",
     type: "floor_text",
-    image: "images/agrBound_1.jpg", 
+    image: "images/agrBound_1.webp", 
     coordinate: [34.68596,133.91886],
   },
   {
@@ -744,7 +744,7 @@ export const buildings = [
     category: "agr",
     layerGroup: "agr",
     type: "floor_text",
-    image: "images/agrBound_2.jpg", 
+    image: "images/agrBound_2.webp", 
     coordinate: [34.68570,133.91761],
   },
   {
@@ -753,7 +753,7 @@ export const buildings = [
     category: "agr",
     layerGroup: "agr",
     type: "floor_text",
-    image: "images/agrBound_3.jpg", 
+    image: "images/agrBound_3.webp", 
     coordinate: [34.68611,133.91762],
   },
   {
@@ -762,7 +762,7 @@ export const buildings = [
     category: "agr",
     layerGroup: "agr",
     type: "floor_text",
-    image: "images/agrBound_4.jpg", 
+    image: "images/agrBound_4.webp", 
     coordinate: [34.68522,133.91410],
   },
   {
@@ -771,7 +771,7 @@ export const buildings = [
     category: "agr",
     layerGroup: "agr",
     type: "floor_text",
-    image: "images/agrSalOffice.jpg", 
+    image: "images/agrSalOffice.webp", 
     coordinate: [34.68569, 133.91406],
   },
   //教育学部
@@ -789,7 +789,7 @@ export const buildings = [
     category: "edu",
     layerGroup: "edu",
     type: "floor_text",
-    image: "images/eduBound_main.jpg", 
+    image: "images/eduBound_main.webp", 
     coordinate: [34.68871,133.92419],
   },
   {
@@ -798,7 +798,7 @@ export const buildings = [
     category: "edu",
     layerGroup: "edu",
     type: "floor_text",
-    image: "images/eduLec.jpg", 
+    image: "images/eduLec.webp", 
     coordinate: [34.68816,133.92421],
   },
   {
@@ -807,7 +807,7 @@ export const buildings = [
     category: "edu",
     layerGroup: "edu",
     type: "floor_text",
-    image: "images/eduEas.jpg", 
+    image: "images/eduEas.webp", 
     coordinate: [34.68853,133.92565],
   },
   {
@@ -816,7 +816,7 @@ export const buildings = [
     category: "edu",
     layerGroup: "edu",
     type: "floor_text",
-    image: "images/eduGym.jpg", 
+    image: "images/eduGym.webp", 
     coordinate: [34.68894,133.92548],
   },
   {
@@ -825,7 +825,7 @@ export const buildings = [
     category: "edu",
     layerGroup: "edu",
     type: "floor_text",
-    image: "images/eduNorMus.jpg", 
+    image: "images/eduNorMus.webp", 
     coordinate: [34.68852, 133.92645],
   },
   {
@@ -834,7 +834,7 @@ export const buildings = [
     category: "edu",
     layerGroup: "edu",
     type: "floor_text",
-    image: "images/eduSouMus.jpg", 
+    image: "images/eduSouMus.webp", 
     coordinate: [34.68818, 133.92638],
   },
   //薬学部
@@ -852,7 +852,7 @@ export const buildings = [
     category: "pha",
     layerGroup: "pha",
     type: "floor_text",
-    image: "images/phaBound_1.jpg", 
+    image: "images/phaBound_1.webp", 
     coordinate: [34.68703,133.91754],
   },
   {
@@ -861,7 +861,7 @@ export const buildings = [
     category: "pha",
     layerGroup: "pha",
     type: "floor_text",
-    image: "images/phaBound_2.jpg", 
+    image: "images/phaBound_2.webp", 
     coordinate: [34.68715,133.91696],
   },
   {
@@ -870,7 +870,7 @@ export const buildings = [
     category: "pha",
     layerGroup: "pha",
     type: "floor_text",
-    image: "images/phaHerbGarden.jpg", 
+    image: "images/phaHerbGarden.webp", 
     coordinate: [34.68731,133.91651],
   }
 ];
